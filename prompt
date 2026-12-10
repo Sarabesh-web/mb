@@ -1,0 +1,565 @@
+Food delivery app — free AI-to-Figma practical workflow
+
+We’ll create a premium dark-themed food delivery app called NOIR BITE.
+
+The goal is to generate most of the UI with AI, import it into Figma, make sure the elements are editable, and finish with a working clickable prototype that you can demonstrate in your Mobile Computing practical.
+
+1. Tools you’ll use
+
+Tool	Purpose	Cost
+Google Stitch	Generate UI screens using prompts	Free access subject to limits
+Figma Starter	Edit layers, Auto Layout, components	Free
+Figma Prototype	Connect screens and interactions	Free
+
+* Google Stitch⁠￼
+* Figma⁠￼
+* Figma Community⁠￼
+
+Important: Don’t accept a flat screenshot as your final design. You want editable frames, text, buttons, cards and navigation elements. If Stitch’s export doesn’t preserve all the layers, use it as a visual reference and rebuild or import the individual elements in Figma.
+
+2. Generate the app in Google Stitch
+
+Open Google Stitch⁠￼ and sign in with your Google account.
+
+Start a new project and paste the following prompt. It is deliberately detailed so the AI produces a consistent app rather than eight unrelated screens.
+
+NOIR BITE — Premium Food Delivery Mobile App
+
+Design a complete, premium dark-mode food delivery mobile application called NOIR BITE.
+
+Product concept
+
+A modern food delivery app where users can discover restaurants, browse food, customise meals, add items to a cart, place orders and track deliveries.
+
+Visual direction
+
+* Premium, sophisticated, modern dark UI.
+* Background: near-black (#101114).
+* Surface/cards: charcoal (#1B1D22).
+* Primary accent: vivid orange (#FF6B35).
+* Secondary accent: warm gold (#FFC36A).
+* Primary text: off-white (#F5F5F5).
+* Secondary text: muted grey (#A0A2A8).
+* Typography: modern sans-serif such as Inter.
+* Rounded cards, subtle borders, soft shadows and clean spacing.
+* High-quality food photography.
+* Avoid excessive gradients, clutter and unnecessary animations.
+
+Mobile design specifications
+
+* Mobile frame: 390 × 844 px.
+* Consistent 8-point spacing system.
+* 24 px horizontal page margins.
+* Consistent navigation and typography.
+* Use reusable buttons, cards, input fields and icons.
+* Ensure content fits the mobile viewport.
+* Create properly named, editable layers and groups.
+* Prefer native text, shapes, frames and components instead of flattened screenshots.
+* Use Auto Layout where appropriate.
+
+Create these 8 screens
+
+1. Splash screen
+
+* NOIR BITE logo.
+* Food-inspired visual identity.
+* Tagline: “Cravings, delivered.”
+* Get Started button.
+
+2. Login screen
+
+* Welcome back heading.
+* Email and password fields.
+* Show/hide password icon.
+* Forgot password link.
+* Sign In button.
+* Create Account link.
+
+3. Home screen
+
+* Greeting: “Good evening!”
+* Delivery location selector.
+* Search bar.
+* Food category icons: Burgers, Pizza, Sushi, Indian, Desserts.
+* Featured restaurant cards.
+* Popular dishes section.
+* Bottom navigation: Home, Explore, Orders, Profile.
+
+4. Explore / Search screen
+
+* Search input.
+* Filter and sorting controls.
+* Food category chips.
+* Restaurant results with images, ratings, delivery time and price.
+* Popular searches.
+
+5. Restaurant details screen
+
+* Large restaurant cover image.
+* Restaurant name, rating, delivery time and cuisine.
+* Menu category tabs.
+* Food item cards with price and Add buttons.
+* Featured dish section.
+
+6. Food details screen
+
+* Large food image.
+* Dish name and description.
+* Price.
+* Quantity selector.
+* Customisation options such as size, toppings and extras.
+* Add to Cart button.
+
+7. Cart and checkout screen
+
+* Selected food items.
+* Quantity adjustment and remove controls.
+* Promo code field.
+* Price breakdown: subtotal, delivery fee, tax and total.
+* Delivery address.
+* Payment method.
+* Place Order button.
+
+8. Order tracking screen
+
+* Order confirmation.
+* Order status timeline: Confirmed, Preparing, Picked Up, Delivered.
+* Delivery partner information.
+* Estimated delivery time.
+* Call and message actions.
+* Back to Home button.
+
+Interaction requirements
+
+Create a clickable user journey:
+Splash → Login → Home → Explore → Restaurant Details → Food Details → Cart → Order Tracking.
+
+Connect all main navigation buttons.
+Add quantity controls and selectable food customisation states where supported.
+Add pressed and selected states to buttons and navigation items.
+Use smooth, consistent transitions.
+Ensure no primary button leads to a missing screen.
+
+Component and layer organisation
+
+Create reusable components for:
+
+* Primary and secondary buttons.
+* Search bar.
+* Food category item.
+* Restaurant card.
+* Food item card.
+* Quantity selector.
+* Bottom navigation bar.
+* Input fields.
+* Status indicators.
+
+Use meaningful layer names such as:
+
+* Screen/Home
+* Header/Location
+* Component/RestaurantCard
+* Component/FoodCard
+* Navigation/BottomBar
+* Button/Primary
+
+Final output
+
+Generate all eight screens with a consistent design system.
+Keep the layout editable and organised.
+Make the screens suitable for importing into Figma Design and further editing.
+Prioritise visual consistency, usability, alignment and a professional practical-exam presentation.
+
+3. Bring the generated screens into Figma
+
+Once Stitch generates the screens:
+
+* Review all eight screens.
+* Use its copy/export-to-Figma option if available.
+* Open your Figma Drafts.
+* Paste or import the generated designs.
+* Check the Layers panel.
+
+Your editable-layer checklist:
+
+* Each screen is a separate frame.
+* Text is selectable and editable.
+* Buttons are individual layers.
+* Images are separate image layers.
+* Cards are grouped logically.
+* Navigation elements are separate.
+* Layer names are understandable.
+
+If the import arrives as a single image, it is not sufficient for demonstrating editable Figma configurations. Use the generated design as a reference and recreate the key elements with native Figma layers.
+
+4. Configure the important Figma features
+
+These are the configurations I’d make sure you can demonstrate in the practical.
+
+A. Auto Layout
+
+Select a button or card and press Shift + A.
+
+* Direction: Horizontal or vertical
+* Padding: 12–16 px
+* Item spacing: 8–12 px
+* Alignment: Centre
+* Resizing: Hug contents / Fill container
+
+B. Components and variants
+
+Select your primary button and press Ctrl + Alt + K on Windows.
+
+Create variants:
+
+* Primary
+* Secondary
+* Disabled
+* Pressed
+
+C. Prototype interactions
+
+Select a button → Prototype tab → drag the connection node to its destination frame.
+
+* Trigger: On click
+* Action: Navigate to
+* Animation: Smart Animate or Dissolve
+* Duration: 300 ms
+
+D. Constraints
+
+Demonstrate:
+
+* Left and right
+* Centre
+* Scale
+* Top and bottom
+
+Use these to explain how elements respond when their parent frame changes.
+
+Help Center +2
+
+5. Connect the eight screens
+
+Use this as your prototype connection plan:
+
+NOIR BITE user journey
+
+* Splash — Get Started → Login
+* Login — Sign In → Home
+* Home — Search or restaurant selection → Explore
+* Explore — Select restaurant → Restaurant Details
+* Restaurant Details — Select food → Food Details
+* Food Details — Add to Cart → Cart
+* Cart — Place Order → Order Tracking
+* Order Tracking — Back to Home → Home
+
+For the bottom navigation, connect Home, Explore, Orders and Profile to their respective screens. If you don’t have separate screens for every tab, use overlays or a simple demonstration state rather than leaving buttons unconnected.
+
+6. Final practical checklist
+
+Practical preparation
+
+0%
+
+Generate all eight screens in Stitch
+
+Import or copy screens into Figma
+
+Check individual editable layers
+
+Create a reusable primary button component
+
+Create a restaurant card component
+
+Apply Auto Layout to buttons and cards
+
+Demonstrate constraints
+
+Connect the eight main screens
+
+Test the complete prototype
+
+Save the Figma file and prepare screenshots
+
+0 of 10 completed
+
+Free-plan clarification: Figma Starter includes Auto Layout, components and interactive prototypes. It has limited AI credits and limits on files in team folders, but you can keep personal work in Drafts. Figma Make is also available with limited usage. Help Center +3
+
+Official guides: Auto Layout⁠￼ · Prototyping⁠￼.
+
+
+/////////
+
+Your 3-hour Figma practical strategy
+
+You have enough time to create two polished app designs, provided you don’t spend the whole exam generating screens or perfecting tiny details.
+
+I’d prepare two different apps:
+
+* NOIR BITE — premium dark food delivery app.
+* STUDYFLOW — modern student productivity app.
+
+Use AI to generate the initial designs, then use Figma to demonstrate actual design skills: editable layers, Auto Layout, components, variants and prototype connections.
+
+The key strategy: build one reusable Figma component library before the exam, then reuse it across both projects.
+
+1. Set up your Figma workspace before exam day
+
+Use one Figma file with three pages. This is a useful arrangement on the free Starter plan, which limits files in a team folder to three Design/Sites files and three pages per file, while Drafts are unlimited. Help Center +1
+
+Mobile Computing – Practical
+
+Page 1 — Components Library
+
+Buttons · Inputs · Cards · Navigation · Typography · Colour styles
+
+Page 2 — Problem 1: NOIR BITE
+
+Food delivery app · 8 screens · prototype flow
+
+Page 3 — Problem 2: STUDYFLOW
+
+Student productivity app · 6 screens · prototype flow
+
+Create the component library in advance. It will save time in both problems.
+
+Reusable components to prepare:
+
+Component	Variants
+Button	Primary, secondary, disabled
+Input field	Default, focused, error
+Card	Restaurant, food, task
+Navigation	Selected, unselected
+Category chip	Active, inactive
+Quantity control	Minus, number, plus
+
+For the exam, copy the component instances and adapt their colours and content to the second app. Don’t waste time rebuilding every element.
+
+2. Your three-hour schedule
+
+180-minute exam plan
+
+Suggested allocation — adjust if your examiner gives specific task requirements.
+
+1
+
+Workspace and question analysis
+
+00–15 min
+
+Create frames, name files/pages, identify required screens.
+
+2
+
+Problem 1 — NOIR BITE
+
+15–60 min
+
+Generate/refine screens, edit layers and apply components.
+
+3
+
+Problem 2 — STUDYFLOW
+
+60–105 min
+
+Generate/refine screens and reuse your component structure.
+
+4
+
+Prototype both apps
+
+105–130 min
+
+Connect the main user journeys and test buttons.
+
+5
+
+Configuration demonstration
+
+130–155 min
+
+Auto Layout, constraints, variants and alignment.
+
+6
+
+Final checks and submission
+
+155–180 min
+
+Check all screens, save, export screenshots if required.
+
+Important: Generate and practise both designs before the exam. Don’t depend on AI generation working perfectly during your timed practical. Keep your design prompts and reference screens ready.
+
+3. The two AI generation prompts
+
+Use Google Stitch for the initial designs. It supports copying generated designs into Figma, but always inspect the exported layers and Auto Layout. LogRocket Blog
+
+Problem 1 — NOIR BITE
+
+8 screens · Premium dark
+
+Create a premium dark-mode mobile food delivery app named NOIR BITE.
+
+Design eight consistent mobile screens at 390 × 844 px.
+
+Screens:
+
+1. Splash
+2. Login
+3. Home dashboard
+4. Explore restaurants
+5. Restaurant details
+6. Food details and customisation
+7. Cart and checkout
+8. Order tracking
+
+Design language:
+
+* Background: #101114
+* Cards: #1B1D22
+* Accent: #FF6B35
+* Secondary accent: #FFC36A
+* Text: #F5F5F5
+* Secondary text: #A0A2A8
+* Premium food photography
+* Modern typography
+* Rounded cards and subtle shadows
+* Consistent 8px spacing system
+
+Create reusable components for buttons, restaurant cards, food cards, input fields, navigation bars and category chips.
+
+Use native editable elements, organised frames, meaningful layer names and Auto Layout. Avoid flattened screenshots.
+
+Create a complete clickable journey:
+Splash → Login → Home → Explore → Restaurant → Food Details → Cart → Order Tracking.
+
+Include selected, pressed and disabled states where appropriate.
+
+Keep all screens visually consistent and suitable for a Figma practical examination.
+
+Problem 2 — STUDYFLOW
+
+6 screens · Modern student productivity
+
+Create a modern student productivity mobile app named STUDYFLOW.
+
+Design six consistent mobile screens at 390 × 844 px.
+
+Screens:
+
+1. Login
+2. Dashboard
+3. Daily Task Planner
+4. Weekly Timetable
+5. Study Progress and Analytics
+6. Profile and Settings
+
+Visual style:
+
+* Modern premium interface
+* Deep navy background: #101827
+* Surface: #1C2738
+* Primary accent: #6C8CFF
+* Secondary accent: #35D6A5
+* Main text: #F5F7FF
+* Secondary text: #AAB5C5
+* Clean typography and subtle gradients
+* Rounded cards and simple icons
+* Consistent spacing and alignment
+
+Dashboard content:
+
+* Welcome greeting
+* Today’s study hours
+* Pending assignments
+* Upcoming classes
+* Daily productivity score
+* Progress charts
+
+Task planner:
+
+* Task name
+* Subject
+* Due date
+* Priority
+* Completion status
+
+Timetable:
+
+* Monday to Saturday
+* Time slots
+* Subject cards
+
+Analytics:
+
+* Weekly study hours
+* Completed tasks
+* Productivity trend
+* Subject-wise progress
+
+Create reusable components for buttons, cards, progress indicators, navigation bars, input fields and status chips.
+
+Use native editable design elements, organised layers, Auto Layout and reusable components. Avoid flattened screenshots.
+
+Connect the main user journey:
+Login → Dashboard → Task Planner → Timetable → Analytics → Profile.
+
+Create a polished, practical-exam-ready Figma design.
+
+4. AI tool strategy — what to use and when
+
+Google Stitch
+
+Main screen generator. Generate both apps before the exam and copy the results into Figma.
+
+Open Stitch⁠￼
+
+Figma Starter
+
+Main practical workspace. Edit, organise, create components and prototype.
+
+Open Figma⁠￼
+
+Figma Make
+
+Optional backup if you need a quick functional prototype. It is not a replacement for demonstrating native Figma Design configurations.
+
+Open Figma Make⁠￼
+
+Figma Starter currently offers 500 AI credits per month with a daily cap of 150. Its Agent and Make have Starter access with limitations. Help Center +2
+
+5. What you must practise before the exam
+
+Figma skill checklist
+
+0/10
+
+Create a mobile frame and set dimensions
+
+Create a button using Auto Layout (Shift + A)
+
+Create a main component (Ctrl + Alt + K)
+
+Create button variants
+
+Configure fill, stroke, corner radius and shadows
+
+Configure text properties and typography
+
+Apply frame constraints
+
+Create prototype connections
+
+Test a complete navigation flow
+
+Export a screen as PNG or PDF
+
+My final advice
+
+Don’t memorise only the two apps. Practise the ability to build a different app quickly using the same process. Your actual exam questions may ask for a banking app, travel app, hospital app or another design.
+
+One more important preparation step: I recommend practising a complete mock three-hour Figma exam with two randomly selected app-design questions. That will test whether you can adapt rather than simply reproduce NOIR BITE and STUDYFLOW.
+
+My suggestion: Get the eight screens generated first. Then spend your practical preparation time learning the actual Figma configurations, because those are the things you should be ready to explain and demonstrate to your examiner.
