@@ -1,0 +1,1437 @@
+Mobile Computing & Communication – Complete Viva Voce Question Bank
+
+I’ll cover the four practical areas in your examination:
+
+* Figma – UI/UX Design (Q1 and Q2)
+* Python Programming (Q3)
+* OMNeT++, INET and Simu5G (Q4)
+* Mobile Computing and Communication – Core Concepts
+
+I’ve used your uploaded OMNeT++ lab exam guide as the primary reference for its six experiments. I’ve also added fundamental subject questions to help you handle questions beyond the exact experiments.
+
+Answers are kept short and easy to speak during a viva.
+
+Part 1 – Mobile Computing Fundamentals
+
+A. Basic concepts
+
+1. What is mobile computing?
+
+Mobile computing is a technology that allows users to access data, applications and communication services using portable devices over wireless networks.
+
+2. What are the three major components of mobile computing?
+
+* Mobile hardware
+* Mobile communication
+* Mobile software
+
+3. What is a mobile device?
+
+A portable electronic device capable of computing and communicating wirelessly, such as a smartphone or tablet.
+
+4. What is wireless communication?
+
+Communication between devices without physical cables, using radio waves or other wireless signals.
+
+5. What is mobility?
+
+The ability of a device or user to move between locations while maintaining network connectivity.
+
+6. What is a cellular network?
+
+A wireless communication network divided into geographical areas called cells, each served by a base station.
+
+7. What is a cell?
+
+A geographical coverage area served by a cellular base station.
+
+8. What is a base station?
+
+A network component that provides wireless communication between mobile devices and the cellular network.
+
+9. What is bandwidth?
+
+The range of frequencies available for transmitting information, commonly expressed in Hz.
+
+10. What is latency?
+
+The time taken for data to travel from source to destination.
+
+11. What is throughput?
+
+The amount of successfully transmitted data per unit of time.
+
+12. What is packet loss?
+
+The percentage or number of packets that fail to reach their destination.
+
+13. What is roaming?
+
+Using another operator’s network when the subscriber moves outside their home network’s coverage.
+
+14. What is handover?
+
+The transfer of an ongoing connection from one cell or base station to another.
+
+15. Difference between handover and roaming?
+
+Handover changes the serving cell, usually within the same network. Roaming involves using another operator’s network.
+
+B. Wireless technologies
+
+16. What is GSM?
+
+Global System for Mobile Communications, a second-generation (2G) cellular technology.
+
+17. What is GPRS?
+
+General Packet Radio Service, a packet-based mobile data service introduced for GSM networks.
+
+18. What is LTE?
+
+Long-Term Evolution, a 4G mobile broadband technology.
+
+19. What is 5G NR?
+
+5G New Radio, the radio access technology used by 5G networks.
+
+20. What is Wi-Fi?
+
+A wireless local area networking technology based on IEEE 802.11 standards.
+
+21. What is Bluetooth?
+
+A short-range wireless technology used for communication between nearby devices.
+
+22. Difference between Wi-Fi and Bluetooth?
+
+Wi-Fi is mainly used for wireless network and internet access, while Bluetooth is used for short-range device communication.
+
+23. What is an access point?
+
+A networking device that allows wireless devices to connect to a network.
+
+24. What is a hotspot?
+
+A location or device that provides wireless network access.
+
+25. What is an ad hoc network?
+
+A network in which devices communicate directly without depending on fixed infrastructure.
+
+Part 2 – Figma Viva (Q1 and Q2)
+
+A. Figma basics
+
+26. What is Figma?
+
+Figma is a cloud-based UI/UX design and prototyping tool.
+
+27. What is UI?
+
+User Interface refers to the visual elements through which users interact with an application.
+
+28. What is UX?
+
+User Experience refers to the overall experience a person has while using an application.
+
+29. Difference between UI and UX?
+
+UI focuses on the appearance and interactive elements. UX focuses on usability and the overall user experience.
+
+30. What is a wireframe?
+
+A basic structural representation of an application’s screen.
+
+31. What is a prototype?
+
+An interactive model of an application used to demonstrate navigation and behaviour.
+
+32. What is a frame in Figma?
+
+A frame is a container used to organise design elements and create screens.
+
+33. What is a layer?
+
+An individual design element, such as text, image, shape or frame.
+
+34. What is a component?
+
+A reusable design element that can be used across multiple screens.
+
+35. What is an instance?
+
+A copy of a main component that remains linked to it.
+
+36. What is a variant?
+
+A variation of a component representing different states or appearances.
+
+37. What is Auto Layout?
+
+Auto Layout automatically arranges elements and manages spacing and padding within a frame.
+
+38. Shortcut for Auto Layout?
+
+Shift + A.
+
+39. What is a constraint?
+
+A rule that controls how an element is positioned or resized relative to its parent frame.
+
+40. What is responsive design?
+
+A design approach that adapts the layout to different screen sizes and devices.
+
+B. Design properties
+
+41. What is Fill?
+
+Fill controls the background colour or appearance of a design element.
+
+42. What is Stroke?
+
+Stroke defines the border or outline of an element.
+
+43. What is Corner Radius?
+
+It controls how rounded the corners of a shape or frame are.
+
+44. What is Opacity?
+
+Opacity controls the transparency of an element.
+
+45. What is a gradient?
+
+A gradual transition between two or more colours.
+
+46. What is typography?
+
+The visual arrangement and styling of text.
+
+47. What is line height?
+
+The vertical distance between lines of text.
+
+48. What is letter spacing?
+
+The spacing between individual characters.
+
+49. What is padding?
+
+The space between the content and the inside edge of its container.
+
+50. What is margin?
+
+The space outside an element separating it from neighbouring elements.
+
+51. What is alignment?
+
+Positioning elements relative to each other or their container.
+
+52. What is a drop shadow?
+
+A visual effect that creates the appearance of a shadow behind an element.
+
+53. What is a design system?
+
+A collection of reusable design rules, colours, typography, components and guidelines.
+
+54. Why do we use components?
+
+To maintain consistency and reduce repeated design work.
+
+55. Why do we use variants?
+
+To manage different component states such as default, hover, pressed and disabled.
+
+C. Prototyping
+
+56. What is the Prototype tab used for?
+
+It is used to connect screens and define interactive behaviour.
+
+57. What is a trigger?
+
+An event that starts an interaction, such as clicking or hovering.
+
+58. What is an action?
+
+The operation performed after a trigger, such as navigating to another screen.
+
+59. What is Smart Animate?
+
+An animation that smoothly transitions between matching layers across frames.
+
+60. What is an overlay?
+
+A screen or element displayed on top of the current screen, such as a popup or menu.
+
+61. What is a transition?
+
+A visual effect used when moving between screens or states.
+
+62. What is Present mode?
+
+A mode used to preview and test a Figma prototype.
+
+63. What is the difference between Navigate To and Open Overlay?
+
+Navigate To changes the current screen; Open Overlay displays another frame over the current screen.
+
+64. What is an interactive component?
+
+A component with its own interactive states and behaviour.
+
+65. Can Figma create a complete working backend?
+
+No. Figma mainly creates interfaces and prototypes; it does not automatically provide a production backend or database.
+
+D. Questions about your two apps
+
+66. What is NOIR BITE?
+
+It is a food delivery mobile application prototype designed using Figma.
+
+67. What are its main features?
+
+Restaurant discovery, food selection, cart, checkout and order tracking.
+
+68. Why did you choose a dark theme?
+
+To create a premium visual appearance and strong contrast for content.
+
+69. What is STUDYFLOW?
+
+It is a student productivity and study planner application prototype.
+
+70. What are its main features?
+
+Task planning, timetable management, study progress tracking and profile management.
+
+71. Why did you use reusable components in both applications?
+
+To maintain consistency, save time and make design changes easier.
+
+72. Are your Figma designs actual mobile applications?
+
+They are interactive UI prototypes, not fully implemented mobile applications.
+
+Part 3 – Python Programming Viva (Q3)
+
+Your Python practical question list hasn’t been provided yet, so these are general Python and programming viva questions, not claims about your prescribed experiments.
+
+A. Python fundamentals
+
+73. What is Python?
+
+Python is a high-level, interpreted, general-purpose programming language.
+
+74. Who developed Python?
+
+Guido van Rossum.
+
+75. When was Python first released?
+
+76. Why is Python called an interpreted language?
+
+Because Python code is executed through an interpreter rather than being directly compiled into a standalone native executable in the traditional workflow.
+
+77. What is a variable?
+
+A variable is a named reference used to store or refer to a value.
+
+78. What are the basic data types in Python?
+
+* int
+* float
+* str
+* bool
+* list
+* tuple
+* set
+* dict
+
+79. What is an integer?
+
+A whole number, such as 10 or -5.
+
+80. What is a float?
+
+A number containing a decimal component, such as 10.5.
+
+81. What is a string?
+
+A sequence of characters enclosed in quotation marks.
+
+82. What is a Boolean?
+
+A data type that represents True or False.
+
+83. What is type conversion?
+
+Changing a value from one data type to another.
+
+Example:
+
+x = int("10")
+
+84. What is input() used for?
+
+It receives input from the user.
+
+85. What is print() used for?
+
+It displays output on the screen.
+
+86. What is an operator?
+
+A symbol or keyword used to perform an operation.
+
+87. Name the types of operators in Python.
+
+Arithmetic, comparison, logical, assignment, bitwise, identity and membership operators.
+
+88. What is a conditional statement?
+
+A statement that executes code based on a condition, such as if, elif and else.
+
+89. What is a loop?
+
+A structure used to execute a block of code repeatedly.
+
+90. Difference between for and while loops?
+
+A for loop iterates over a sequence or iterable. A while loop repeats as long as its condition is true.
+
+91. What is break?
+
+It terminates the nearest enclosing loop.
+
+92. What is continue?
+
+It skips the remaining statements in the current iteration and moves to the next iteration.
+
+93. What is pass?
+
+It is a placeholder statement that performs no operation.
+
+B. Functions and data structures
+
+94. What is a function?
+
+A reusable block of code designed to perform a particular task.
+
+95. How do you define a function?
+
+Using the def keyword.
+
+def add(a, b):
+    return a + b
+
+96. What is a parameter?
+
+A variable specified in a function definition.
+
+97. What is an argument?
+
+An actual value passed to a function when it is called.
+
+98. What is recursion?
+
+A technique in which a function calls itself.
+
+99. What is a list?
+
+An ordered, mutable collection of elements.
+
+100. What is a tuple?
+
+An ordered, immutable collection of elements.
+
+101. Difference between list and tuple?
+
+Lists can be modified; tuples cannot be modified after creation.
+
+102. What is a dictionary?
+
+A collection of key-value pairs.
+
+103. What is a set?
+
+An unordered collection of unique elements.
+
+104. What is indexing?
+
+Accessing an element using its position.
+
+105. What is slicing?
+
+Extracting a portion of a sequence.
+
+Example:
+
+a = [10, 20, 30, 40]
+print(a[1:3])
+
+106. What is a module?
+
+A Python file containing reusable code, such as functions and variables.
+
+107. What is a package?
+
+A collection of related Python modules.
+
+108. What is an exception?
+
+An error condition that occurs during program execution.
+
+109. How do you handle exceptions?
+
+Using try, except, else and finally.
+
+110. What is file handling?
+
+Reading from and writing to files using Python.
+
+C. Programming concepts
+
+111. What is an algorithm?
+
+A finite sequence of steps to solve a problem.
+
+112. What is a flowchart?
+
+A graphical representation of an algorithm.
+
+113. What is debugging?
+
+The process of identifying and fixing errors in a program.
+
+114. What is syntax error?
+
+An error caused by incorrect programming language syntax.
+
+115. What is a logical error?
+
+An error where the program executes but produces an incorrect result.
+
+116. What is a runtime error?
+
+An error that occurs while a program is executing.
+
+117. What is indentation in Python?
+
+Whitespace at the beginning of a line used to define code blocks.
+
+118. What is OOP?
+
+Object-Oriented Programming, a programming approach based on classes and objects.
+
+119. What is a class?
+
+A blueprint for creating objects.
+
+120. What is an object?
+
+An instance of a class.
+
+121. What is inheritance?
+
+A feature that allows one class to acquire properties and methods from another class.
+
+122. What is polymorphism?
+
+The ability to use a common interface for different underlying implementations.
+
+123. What is encapsulation?
+
+Combining data and methods into a single unit and controlling access to internal details.
+
+124. What is a constructor in Python?
+
+The __init__() method is commonly used to initialise an object’s attributes.
+
+125. What is a lambda function?
+
+A small anonymous function defined using the lambda keyword.
+
+Part 4 – OMNeT++ and INET Viva (Q4)
+
+This section follows your uploaded OMNeT++ guide, including its six experiments.
+
+A. OMNeT++ fundamentals
+
+126. What is OMNeT++?
+
+OMNeT++ is a modular, component-based discrete-event simulation framework mainly used for modelling and simulating communication networks.
+
+127. What is discrete-event simulation?
+
+A simulation approach in which the system state changes at specific event times.
+
+128. What is the full form of OMNeT++?
+
+Objective Modular Network Testbed in C++.
+
+129. What is INET?
+
+INET is a framework that provides network protocols, devices and communication models for OMNeT++.
+
+130. What is Simu5G?
+
+Simu5G is a simulation framework for modelling 5G cellular networks using OMNeT++.
+
+131. What is the difference between OMNeT++, INET and Simu5G?
+
+* OMNeT++ provides the simulation environment.
+* INET provides general network models and protocols.
+* Simu5G provides 5G network models.
+
+132. What is a NED file?
+
+A Network Description file that defines network topology, modules, connections and parameters.
+
+133. What is an INI file?
+
+The omnetpp.ini file contains simulation configurations and parameter settings.
+
+134. What is a module?
+
+A component representing a part of a simulated system.
+
+135. What is a simple module?
+
+A module that implements behaviour using C++ code.
+
+136. What is a compound module?
+
+A module constructed from multiple submodules.
+
+137. What is a network in OMNeT++?
+
+A top-level module that defines the complete simulated network.
+
+138. What is Qtenv?
+
+The graphical user interface used to run, observe and control simulations.
+
+139. What is Cmdenv?
+
+The command-line simulation environment.
+
+140. What is a simulation event?
+
+An occurrence scheduled at a particular simulation time that changes the state of the model.
+
+141. What is a simulation time limit?
+
+The maximum simulated time for which a simulation is allowed to run.
+
+142. What is a random seed?
+
+A value used to initialise a random number generator so that a random simulation run can be reproduced.
+
+143. Why do we use multiple repetitions?
+
+To reduce the effect of random variation and obtain more reliable average results.
+
+144. What is a scalar result?
+
+A single recorded measurement, often a final value or statistical summary.
+
+145. What is a vector result?
+
+A sequence of recorded values over simulation time.
+
+146. What is a PCAP file?
+
+A file that stores captured network packet information.
+
+147. What is the difference between .sca and .vec?
+
+.sca stores scalar results, while .vec stores time-series vector data.
+
+148. What is the purpose of the Results folder?
+
+It stores simulation outputs such as scalar, vector and packet capture files.
+
+149. What is a parameter in OMNeT++?
+
+A configurable value used by a module or network.
+
+150. What is mobility modelling?
+
+Simulating how network nodes move within a specified environment.
+
+151. Name some mobility models used in INET.
+
+* LinearMobility
+* CircularMobility
+* RandomWaypointMobility
+* StationaryMobility
+
+152. What is RandomWaypointMobility?
+
+A mobility model in which a node chooses a random destination, moves towards it, pauses and repeats.
+
+153. What is LinearMobility?
+
+A mobility model in which a node moves in a specified direction at a configured speed.
+
+B. Experiment 1 – 5G handover
+
+154. What is UE?
+
+UE stands for User Equipment, such as a smartphone.
+
+155. What is gNB?
+
+gNB stands for Next Generation Node B, the 5G base station.
+
+156. What is 5G NR?
+
+5G New Radio is the radio access technology used by 5G networks.
+
+157. What is handover in 5G?
+
+The transfer of an ongoing UE connection from one serving cell to another.
+
+158. Why is handover required?
+
+To maintain connectivity when a UE moves away from its current serving cell.
+
+159. What is SINR?
+
+Signal-to-Interference-plus-Noise Ratio. It measures the desired signal strength relative to interference and noise.
+
+160. What is CQI?
+
+Channel Quality Indicator. It reports channel quality and helps determine suitable transmission parameters.
+
+161. What happens to SINR when a UE moves away from its serving gNB?
+
+It generally decreases as the serving signal becomes weaker, although interference and neighbouring cells also affect it.
+
+162. Why does throughput decrease during handover?
+
+Signalling, switching and temporary interruption can cause packet delays or losses.
+
+163. How does UE speed affect handover?
+
+A faster UE crosses cell boundaries sooner, making handover timing more challenging.
+
+164. What is a downlink?
+
+Communication from a base station or network towards a mobile device.
+
+165. What is uplink?
+
+Communication from a mobile device towards the network.
+
+166. What is UDP?
+
+User Datagram Protocol, a connectionless transport-layer protocol.
+
+167. Why use UDP traffic in the simulation?
+
+To generate application traffic and study throughput, delay and packet delivery.
+
+168. What is handover interruption?
+
+The period during handover when packet reception is temporarily interrupted or delayed.
+
+169. How is interruption measured in your guide?
+
+Using the largest gap between consecutive packet reception times at the UE.
+
+C. Experiment 2 – GSM, GTP, S1AP and NGAP
+
+170. What is GSM?
+
+Global System for Mobile Communications, a 2G cellular standard.
+
+171. What is BTS?
+
+Base Transceiver Station. It communicates wirelessly with mobile devices.
+
+172. What is BSC?
+
+Base Station Controller. It controls and manages multiple BTSs.
+
+173. What is MSC?
+
+Mobile Switching Centre. It manages call switching and mobility-related services.
+
+174. What is the A-interface?
+
+The interface between the BSC and MSC in GSM.
+
+175. What is BSSAP?
+
+Base Station System Application Part, used for signalling between the BSS and MSC.
+
+176. What is BSSMAP?
+
+Base Station System Management Application Part, used for BSS management and radio resource-related signalling.
+
+177. What is DTAP?
+
+Direct Transfer Application Part, which carries signalling between the mobile station and core network through the BSS.
+
+178. Difference between BSSMAP and DTAP?
+
+BSSMAP handles BSC-to-MSC management signalling. DTAP carries mobile-station-to-core signalling relayed through the BSS.
+
+179. What is GTP?
+
+GPRS Tunnelling Protocol, used to carry user data and control information in mobile networks.
+
+180. What is GTP-U?
+
+GTP User Plane, used to tunnel user data between network nodes.
+
+181. What is GTP-C?
+
+GTP Control Plane, used to manage tunnels and sessions.
+
+182. What is TEID?
+
+Tunnel Endpoint Identifier. It identifies a particular tunnel endpoint in GTP.
+
+183. What is encapsulation?
+
+Wrapping one packet inside another packet for transmission through a network.
+
+184. What is an inner IP packet?
+
+The original user-data IP packet carried inside an outer tunnel packet.
+
+185. What is S1AP?
+
+S1 Application Protocol, used for signalling between the LTE eNodeB and MME.
+
+186. What is NGAP?
+
+Next Generation Application Protocol, used for signalling between the 5G gNB and AMF over the N2 interface.
+
+187. What is SCTP?
+
+Stream Control Transmission Protocol, a transport protocol used by S1AP and NGAP signalling.
+
+188. Which transport protocol carries S1AP messages?
+
+SCTP.
+
+189. Which transport protocol carries GTP-U?
+
+UDP.
+
+190. What is the difference between control plane and user plane?
+
+The control plane manages signalling and network operations. The user plane carries actual user data.
+
+191. What is NAS?
+
+Non-Access Stratum, signalling between the mobile device and the core network.
+
+192. What is AS?
+
+Access Stratum, the radio-access-related protocol functionality between the device and radio access network.
+
+193. What is an Attach Request?
+
+A signalling message used by an LTE device to request network attachment.
+
+194. What is Initial UE Message?
+
+An S1AP or NGAP message used by the radio access network to forward initial UE signalling to the core network.
+
+195. What is Initial Context Setup?
+
+A procedure used to establish the required UE context and radio access resources.
+
+196. What is the difference between 4G and 5G signalling in this experiment?
+
+4G uses S1AP between eNodeB and MME; 5G uses NGAP between gNB and AMF.
+
+197. What is Wireshark Decode As?
+
+A feature used to tell Wireshark which protocol should be used to decode traffic on a particular port or packet stream.
+
+198. What is a Flow Graph?
+
+A Wireshark feature that visually represents packet exchanges between communicating endpoints.
+
+199. What is Protocol Hierarchy?
+
+A Wireshark statistics view showing the protocol layers present in a capture.
+
+D. Experiment 3 – Mobile IPv6
+
+200. What is Mobile IP?
+
+A protocol approach that allows a mobile device to maintain communication while moving between networks.
+
+201. What is Mobile IPv6?
+
+An IPv6 mobility mechanism that allows a mobile node to maintain its permanent home address while moving between networks.
+
+202. What is a Mobile Node?
+
+A device that changes its point of attachment between networks.
+
+203. What is a Home Address?
+
+The permanent IP address associated with a mobile node.
+
+204. What is a Care-of Address?
+
+A temporary address used by a mobile node in a visited network.
+
+205. What is a Home Agent?
+
+A router or network entity that maintains the binding between the mobile node’s home address and Care-of Address.
+
+206. What is a Correspondent Node?
+
+The device communicating with the mobile node.
+
+207. What is a Binding Update?
+
+A message that informs the Home Agent or another relevant node about the mobile node’s current Care-of Address.
+
+208. What is a Binding Acknowledgement?
+
+A message acknowledging a Binding Update.
+
+209. What is triangular routing?
+
+A routing situation in which packets travel through the Home Agent before reaching the mobile node, creating a longer route.
+
+210. What is route optimisation?
+
+A mechanism that allows more direct communication by updating the correspondent node with the mobile node’s current binding.
+
+211. What happens when a mobile node enters a foreign network?
+
+It detects the new network, configures a Care-of Address and updates its binding information.
+
+212. What is movement detection?
+
+The process of identifying that a mobile node has moved to a different network.
+
+213. Which Wireshark filter is used for Mobile IPv6?
+
+mip6
+
+214. Which filter is useful for observing IPv6 router advertisements?
+
+icmpv6
+
+215. What is xMIPv6 in your lab guide?
+
+It refers to the Mobile IPv6 functionality used in the INET example simulations.
+
+E. Experiment 4 – DSDV and AODV
+
+216. What is MANET?
+
+Mobile Ad Hoc Network, a wireless network formed by mobile devices without fixed infrastructure.
+
+217. What is DSDV?
+
+Destination-Sequenced Distance-Vector, a proactive routing protocol.
+
+218. What is AODV?
+
+Ad Hoc On-Demand Distance Vector, a reactive routing protocol.
+
+219. What is proactive routing?
+
+A routing approach in which routes are maintained before they are needed.
+
+220. What is reactive routing?
+
+A routing approach in which routes are discovered only when required.
+
+221. Difference between DSDV and AODV?
+
+DSDV maintains routing tables continuously, whereas AODV discovers routes on demand.
+
+222. What is RREQ?
+
+Route Request, a message broadcast by AODV to discover a route.
+
+223. What is RREP?
+
+Route Reply, a message sent in response to a route request.
+
+224. What is RERR?
+
+Route Error, a message used to indicate that a route is no longer valid.
+
+225. Why does AODV have route discovery delay?
+
+Because it must discover a route using RREQ and RREP before sending data along a new route.
+
+226. Why does DSDV have periodic overhead?
+
+Because it periodically exchanges routing table information even when no data traffic needs a new route.
+
+227. What is PDR?
+
+Packet Delivery Ratio, the percentage of sent packets successfully received.
+
+228. How is PDR calculated?
+
+PDR=\frac{\text{Packets received}}{\text{Packets sent}}\times100
+
+229. What is average end-to-end delay?
+
+The average time taken by successfully delivered packets to reach their destinations.
+
+230. How is average delay calculated?
+
+D_{avg}=\frac{\text{Total end-to-end delay}}{\text{Packets received}}
+
+231. What is routing overhead?
+
+The amount of routing control traffic relative to the data successfully delivered.
+
+232. Why does mobility affect routing?
+
+Node movement can break communication links, requiring routes to be updated or rediscovered.
+
+233. Which protocol performs better at high mobility?
+
+It depends on the scenario and metrics. AODV may adapt through on-demand route discovery, while DSDV may suffer from stale routing information. Your simulation results should determine the conclusion.
+
+234. What is IEEE 802.11?
+
+A family of standards for wireless local area networking.
+
+235. What is Random Waypoint Mobility?
+
+A model in which nodes move towards randomly selected destinations with possible pauses between movements.
+
+236. Why are multiple UDP flows created?
+
+To generate traffic between different source and destination pairs and evaluate routing performance.
+
+F. Experiment 5 – PCAP and Wireshark
+
+237. What is PCAP?
+
+Packet Capture, a format used to store network packet data.
+
+238. Why do we export PCAP from OMNeT++?
+
+To inspect simulated network packets in Wireshark.
+
+239. What is Wireshark?
+
+An open-source network protocol analyser.
+
+240. What is a packet?
+
+A formatted unit of data transmitted across a network.
+
+241. What is a packet capture?
+
+The recording of network packets for analysis.
+
+242. What is a display filter?
+
+A filter that controls which packets are displayed from an existing capture.
+
+243. What is a capture filter?
+
+A filter that determines which packets are collected during packet capture.
+
+244. Difference between capture filter and display filter?
+
+A capture filter controls what gets stored; a display filter controls what is shown. A display filter does not delete packets from the capture.
+
+245. What is the udp filter?
+
+It displays UDP packets.
+
+246. What is the icmp filter?
+
+It displays Internet Control Message Protocol packets.
+
+247. What is the aodv filter?
+
+It displays packets decoded as AODV routing messages.
+
+248. What is the mip6 filter?
+
+It displays Mobile IPv6 signalling packets.
+
+249. Why might PCAP packet counts differ from OMNeT++ scalar counts?
+
+PCAP records packets passing through the selected interface, potentially including control packets and retransmissions. Scalar results may record application-level statistics or per-module totals.
+
+250. What is I/O Graph in Wireshark?
+
+A graph that displays packet or byte activity over time.
+
+251. What is Statistics → Conversations?
+
+A view that summarises communication between endpoints.
+
+252. Why is simulation useful for protocol verification?
+
+It is repeatable and controllable, requires no physical network hardware and allows detailed packet inspection.
+
+G. Experiment 6 – Cellular Network Performance Mini Project
+
+253. What is network performance evaluation?
+
+The process of measuring how effectively a network operates using metrics such as throughput, delay and packet loss.
+
+254. What is a performance metric?
+
+A measurable value used to evaluate network behaviour.
+
+255. Name four network performance metrics.
+
+Throughput, delay, packet loss and jitter.
+
+256. What is jitter?
+
+Variation in packet delay over time.
+
+257. Why are repeated simulation runs required?
+
+To reduce random variation and make results more reliable.
+
+258. What is a random seed?
+
+A value that controls the initial state of a random number generator.
+
+259. What is a confidence interval?
+
+An interval expressing uncertainty around an estimated population parameter, such as the mean.
+
+260. What is a 95% confidence interval?
+
+A confidence interval constructed using a method that, under its assumptions, would contain the true parameter in 95% of repeated samples.
+
+261. Why do we use a confidence interval?
+
+To show the uncertainty and consistency of measured results.
+
+262. What does a narrow confidence interval indicate?
+
+It indicates a more precise estimate of the mean.
+
+263. Which Python libraries are used in your guide?
+
+* Pandas
+* NumPy
+* Matplotlib
+
+264. What is Pandas?
+
+A Python library used for data manipulation and analysis.
+
+265. What is NumPy?
+
+A Python library for numerical and array-based computations.
+
+266. What is Matplotlib?
+
+A Python library used for creating graphs and visualisations.
+
+267. What is a CSV file?
+
+Comma-Separated Values, a text format used to store tabular data.
+
+268. Why do we use graphs in network analysis?
+
+To visually understand how network performance changes with different parameters.
+
+269. What is a line graph?
+
+A graph that connects data points to show trends over a continuous or ordered variable.
+
+270. What is an error bar?
+
+A graphical indicator that represents uncertainty or variability in a measurement.
+
+271. What is the purpose of the groupby() function in Pandas?
+
+It groups rows based on common values so that calculations can be performed on each group.
+
+272. What is the purpose of read_csv()?
+
+It reads a CSV file into a Pandas DataFrame.
+
+273. Why does the guide recommend at least five repetitions?
+
+Each random seed can produce different behaviour. Multiple runs help reduce the effect of chance.
+
+274. What is the recommended report length in your guide?
+
+Four to six pages.
+
+275. What sections should the mini-project report contain?
+
+Introduction, scenario, results, discussion and conclusion.
+
+Part 5 – Additional Important Mobile Computing Viva
+
+These questions extend beyond the six experiments and are useful for general subject knowledge.
+
+276. What is a mobile operating system?
+
+An operating system designed to manage mobile devices and their hardware and software resources.
+
+277. Give examples of mobile operating systems.
+
+Android and iOS.
+
+278. What is an IP address?
+
+A logical address used to identify a device or network interface in an IP network.
+
+279. Difference between IPv4 and IPv6?
+
+IPv4 uses 32-bit addresses; IPv6 uses 128-bit addresses.
+
+280. What is DHCP?
+
+Dynamic Host Configuration Protocol, which automatically assigns network configuration to devices.
+
+281. What is DNS?
+
+Domain Name System, which translates domain names into IP addresses.
+
+282. What is TCP?
+
+Transmission Control Protocol, a connection-oriented transport protocol that provides reliable, ordered data delivery.
+
+283. Difference between TCP and UDP?
+
+TCP provides reliable, ordered delivery. UDP is connectionless and has lower protocol overhead but does not guarantee delivery.
+
+284. What is a router?
+
+A networking device that forwards packets between networks.
+
+285. What is a gateway?
+
+A device or network node that connects different networks or serves as an entry/exit point.
+
+286. What is a protocol?
+
+A set of rules governing communication between devices.
+
+287. What is a network topology?
+
+The physical or logical arrangement of network devices and connections.
+
+288. What is a client-server architecture?
+
+A model in which clients request services and servers provide them.
+
+289. What is cloud computing?
+
+The delivery of computing resources and services over a network, usually the internet.
+
+290. What is edge computing?
+
+Processing data near the devices or sources that generate it, rather than sending everything to a distant cloud.
+
+291. What is IoT?
+
+Internet of Things: physical devices connected to networks to collect and exchange data.
+
+292. What is network security?
+
+The protection of networks and data from unauthorised access, misuse and attacks.
+
+293. What is encryption?
+
+The conversion of readable data into an encoded form to protect its confidentiality.
+
+294. What is authentication?
+
+Verifying the identity of a user or device.
+
+295. What is authorisation?
+
+Determining what an authenticated user or device is allowed to access.
+
+Part 6 – Rapid-fire revision
+
+These are particularly useful when the examiner asks short questions one after another.
+
+Question	Answer
+Full form of GSM?	Global System for Mobile Communications
+Full form of LTE?	Long-Term Evolution
+Full form of UE?	User Equipment
+Full form of gNB?	Next Generation Node B
+Full form of SINR?	Signal-to-Interference-plus-Noise Ratio
+Full form of CQI?	Channel Quality Indicator
+Full form of GTP?	GPRS Tunnelling Protocol
+Full form of TEID?	Tunnel Endpoint Identifier
+Full form of S1AP?	S1 Application Protocol
+Full form of NGAP?	Next Generation Application Protocol
+Full form of SCTP?	Stream Control Transmission Protocol
+Full form of MN?	Mobile Node
+Full form of HA?	Home Agent
+Full form of CN?	Correspondent Node
+Full form of CoA?	Care-of Address
+Full form of BU?	Binding Update
+Full form of BA?	Binding Acknowledgement
+Full form of DSDV?	Destination-Sequenced Distance-Vector
+Full form of AODV?	Ad Hoc On-Demand Distance Vector
+Full form of RREQ?	Route Request
+Full form of RREP?	Route Reply
+Full form of RERR?	Route Error
+Full form of PDR?	Packet Delivery Ratio
+Full form of PCAP?	Packet Capture
+Full form of MANET?	Mobile Ad Hoc Network
+Full form of UDP?	User Datagram Protocol
+Full form of TCP?	Transmission Control Protocol
+What is .ned?	Network description file
+What is .ini?	Simulation configuration file
+What is .sca?	Scalar result file
+What is .vec?	Vector result file
+What is .pcap?	Packet capture file
+Figma Auto Layout shortcut?	Shift + A
+Figma component shortcut on Windows?	Ctrl + Alt + K
+Python function keyword?	def
+Python output function?	print()
+Python input function?	input()
+Python list brackets?	[]
+Python tuple brackets?	()
+Python dictionary brackets?	{}
+
+Part 7 – Test yourself: Interactive mock viva
+
+Let’s check whether you can answer without looking at the notes.
+
+10-question mock viva
+
+Mixed syllabus
+
+Choose one answer for each question, then check your score.
+
+1. Which file stores time-dependent simulation results in OMNeT++?
+
+.sca
+
+.vec
+
+.ned
+
+.ini
+
+2. Which protocol uses RREQ and RREP?
+
+DSDV
+
+GTP
+
+AODV
+
+S1AP
+
+3. Which protocol carries S1AP messages?
+
+UDP
+
+TCP
+
+SCTP
+
+ICMP
+
+4. What is the purpose of a Figma component?
+
+Run Python code
+
+Reuse design elements
+
+Capture packets
+
+Create a database
+
+5. What does PDR measure?
+
+Signal strength
+
+Packet delivery percentage
+
+Network bandwidth
+
+Simulation time
+
+6. What does a Care-of Address represent?
+
+Permanent home address
+
+Temporary address in a visited network
+
+MAC address
+
+DNS address
+
+7. Which Python library is used for plotting graphs?
+
+NumPy only
+
+Matplotlib
+
+Pandas only
+
+OS
+
+8. What is the difference between a capture filter and display filter?
+
+No difference
+
+Capture controls stored packets; display controls shown packets
+
+Display deletes packets
+
+Capture changes packet contents
+
+9. What does SINR stand for?
+
+Signal Internet Network Rate
+
+Signal-to-Interference-plus-Noise Ratio
+
+System Input Network Range
+
+Signal Information Noise Rate
+
+10. Which OMNeT++ file describes network topology?
+
+.sca
+
+.vec
+
+.ned
+
+.pcap
+
+Submit answers (0/10)
+
+What you should prioritise before the exam
+
+* Learn the Figma terminology and demonstrate Auto Layout, components and prototyping.
+* Memorise the difference between DSDV and AODV, and the formulas for PDR, delay and overhead.
+* Understand UE, gNB, handover, SINR and CQI.
+* Learn the Mobile IPv6 terms: MN, HA, CN, CoA, BU and BA.
+* Practise Wireshark filters and understand PCAP, .sca and .vec.
+* Be able to explain your Python program line by line.
+
+Source limitation: Your uploaded guide provides six OMNeT++ experiments and some experiment-specific viva answers. The Figma and Python sections above are general viva preparation; I haven’t yet seen your prescribed Python practical list, so those questions may need to be expanded or adjusted to match it.
+
+You can use this as your main revision bank. The best next practice is to answer the questions aloud, not just read them.
